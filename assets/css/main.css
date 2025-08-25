@@ -1,0 +1,12 @@
+
+/* Detensor site specific styles */
+.hero .title{font-size: clamp(1.9rem, 3.5vw, 3.25rem); font-weight:900}
+.kpi{display:flex; gap:1rem; flex-wrap:wrap}
+.kpi .pill{background:#e6efff; color:var(--blue); padding:.6rem .9rem; border-radius:999px; font-weight:800}
+.steps{counter-reset: s}
+.step{display:grid; gap:.5rem; padding:1rem; border-radius:16px; background:#fff; border:1px solid #eef2f7}
+.step::before{counter-increment:s; content: counter(s); width:40px; height:40px; border-radius:12px; display:grid; place-items:center; background:#e4f0ff; color:var(--blue); font-weight:900}
+.reviews{display:grid; gap:1rem}
+.review{background:#fff; border:1px solid #eef2f7; border-radius:16px; padding:1rem}
+.cert-grid{display:grid; gap:1rem}
+@media(min-width:768px){.reviews{grid-template-columns: repeat(3,1fr)} .cert-grid{grid-template-columns: repeat(3,1fr)}}
